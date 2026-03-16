@@ -1,0 +1,78 @@
+@font-face {
+  font-family: "Bricolage Grotesque";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "General Sans";
+  font-style: normal;
+  font-weight: 200 700;
+  font-display: swap;
+  src: url("/assets/fonts/GeneralSans.woff2") format("woff2");
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light mode — crisp slate-white editorial */
+    --background: 0.98 0.002 240;
+    --foreground: 0.15 0.01 260;
+
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.01 260;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.01 260;
+
+    --primary: 0.52 0.14 195;
+    --primary-foreground: 1 0 0;
+
+    --secondary: 0.94 0.005 240;
+    --secondary-foreground: 0.25 0.01 260;
+
+    --muted: 0.94 0.005 240;
+    --muted-foreground: 0.52 0.015 250;
+
+    --accent: 0.94 0.015 195;
+    --accent-foreground: 0.25 0.02 200;
+
+    --destructive: 0.55 0.2 25;
+    --destructive-foreground: 1 0 0;
+
+    --border: 0.9 0.007 240;
+    --input: 0.9 0.007 240;
+    --ring: 0.52 0.14 195;
+
+    --radius: 0.5rem;
+
+    --chart-1: 0.52 0.14 195;
+    --chart-2: 0.65 0.12 150;
+    --chart-3: 0.72 0.1 80;
+    --chart-4: 0.6 0.15 300;
+    --chart-5: 0.55 0.18 30;
+
+    --sidebar: 0.96 0.004 240;
+    --sidebar-foreground: 0.15 0.01 260;
+    --sidebar-primary: 0.52 0.14 195;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.01 240;
+    --sidebar-accent-foreground: 0.25 0.01 260;
+    --sidebar-border: 0.9 0.007 240;
+    --sidebar-ring: 0.52 0.14 195;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
